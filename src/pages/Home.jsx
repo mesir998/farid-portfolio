@@ -19,7 +19,7 @@ const Home = () => {
             </div>
 
             {/* Headline Utama */}
-            <h1 className="text-5xl font-extrabold leading-tight text-white md:text-6xl lg:text-7xl select-none cursor-default">
+            <h1 className="text-4xl font-extrabold leading-tight text-white sm:text-5xl md:text-6xl lg:text-7xl select-none cursor-default">
               Hi, I'm <br />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-500 to-[#00C68D]">
                 Farid Akbar
